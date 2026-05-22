@@ -1,0 +1,6 @@
+{
+  "name": "To-Do List",
+  "description": "Aplikasi Daftar Tugas (To-Do List) modern dengan penyimpanan localStorage, animasi transisi yang halus, filter kategori, dan pencarian tugas.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
